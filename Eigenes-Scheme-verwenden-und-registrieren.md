@@ -1,4 +1,4 @@
-Eigene scheme class schreiben und im Projekt-AddOn ablegen
+#### Eigene scheme class schreiben und im Projekt-AddOn ablegen
 
 ```php
 <?php
@@ -9,7 +9,7 @@ class my_yrewrite_scheme extends rex_yrewrite_scheme
 }
 ```
 
-In der boot.php Datei des Projekt-AddOns dann das scheme registrieren
+#### In der boot.php Datei des Projekt-AddOns dann das scheme registrieren
 
 **bis Version <= 1.0-beta1**
 
