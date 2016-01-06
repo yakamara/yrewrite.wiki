@@ -27,3 +27,9 @@ rex_extension::register('PACKAGES_INCLUDED', function (rex_extension_point $ep) 
 <?php
 rex_yrewrite::setScheme(new my_yrewrite_scheme());
 
+```
+
+#### scheme Beispiele
+
+- **[gharlan](https://github.com/gharlan)** - https://gist.github.com/gharlan/a70704b1c309cb1281c1
+_REDAXO 4, kann aber leicht für REDAXO 5 portiert werden_
