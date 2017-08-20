@@ -33,3 +33,4 @@ rex_yrewrite::setScheme(new my_yrewrite_scheme());
 
 - **[gharlan](https://github.com/gharlan)** - https://gist.github.com/gharlan/a70704b1c309cb1281c1
 _REDAXO 4, kann aber leicht für REDAXO 5 portiert werden_
+- **[Tricks](https://github.com/FriendsOfREDAXO/tricks/blob/master/addons_yrewrite_url_schemes.md)**
